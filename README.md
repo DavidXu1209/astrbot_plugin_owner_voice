@@ -1,5 +1,7 @@
 # 按需语音（astrbot_plugin_owner_voice）
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Engine](https://img.shields.io/badge/Engine-AstrBot-green) ![Platform](https://img.shields.io/badge/Platform-QQ-lightgrey) ![Plugin](https://img.shields.io/badge/Plugin-Voice-orange) ![License](https://img.shields.io/badge/License-MIT-yellow)
+
 一个 AstrBot 插件：只有**指定的主人本人在私聊里明确要求**时，才把这次回复念成中文女声语音发出来；没有配置 BreezeBlue 音色时，自动使用免 Key 的微软 edge-tts 声音。深夜主人道晚安时，还可以按概率主动回一条晚安语音（有频率上限）。
 
 - 插件名：`astrbot_plugin_owner_voice`
